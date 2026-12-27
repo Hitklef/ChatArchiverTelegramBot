@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup><OutputType>Exe</OutputType><ServerGarbageCollector>false</ServerGarbageCollector></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ChatArchiverBot.Infrastructure/ChatArchiverBot.Infrastructure.csproj" />
+    <ProjectReference Include="../ChatArchiverBot.Application/ChatArchiverBot.Application.csproj" />
+    <ProjectReference Include="../ChatArchiverBot.Domain/ChatArchiverBot.Domain.csproj" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+</Project>

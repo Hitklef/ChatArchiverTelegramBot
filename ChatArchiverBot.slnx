@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ChatArchiverBot.Application/ChatArchiverBot.Application.csproj" />
+    <Project Path="src/ChatArchiverBot.Domain/ChatArchiverBot.Domain.csproj" />
+    <Project Path="src/ChatArchiverBot.Host/ChatArchiverBot.Host.csproj" />
+    <Project Path="src/ChatArchiverBot.Infrastructure/ChatArchiverBot.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ChatArchiverBot.Application.Tests/ChatArchiverBot.Application.Tests.csproj" />
+    <Project Path="tests/ChatArchiverBot.Domain.Tests/ChatArchiverBot.Domain.Tests.csproj" />
+    <Project Path="tests/ChatArchiverBot.Host.Tests/ChatArchiverBot.Host.Tests.csproj" />
+    <Project Path="tests/ChatArchiverBot.Infrastructure.Tests/ChatArchiverBot.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>

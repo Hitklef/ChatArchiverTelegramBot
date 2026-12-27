@@ -1,0 +1,14 @@
+# The showcase of chat-archiver: every view and function in schema archive_api,
+# the only things other applications read. Written by the test of category Database;
+# never edited by hand. To update it on purpose, run those tests with
+# CHATARCHIVER_UPDATE_SHOWCASE=<name of the database for tests>.
+#
+# Adding a view, a function, or a column at the end of a view is free.
+# Changing or removing one is done as a new version beside the old one (v_messages_v2),
+# and the pull request says until which date the old one lives.
+
+== view columns ==
+
+== view definitions ==
+
+== functions ==

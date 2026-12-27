@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/ChatArchiverBot.Host/ChatArchiverBot.Host.csproj" />
+    <ProjectReference Include="../../src/ChatArchiverBot.Infrastructure/ChatArchiverBot.Infrastructure.csproj" />
+    <ProjectReference Include="../../src/ChatArchiverBot.Application/ChatArchiverBot.Application.csproj" />
+    <ProjectReference Include="../../src/ChatArchiverBot.Domain/ChatArchiverBot.Domain.csproj" />
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The stand-in for Bot API and the sample updates are written once, next to the adapter's own tests. -->
+    <Compile Include="../ChatArchiverBot.Infrastructure.Tests/Telegram/FakeTelegram.cs" Link="Shared/FakeTelegram.cs" />
+    <Compile Include="../ChatArchiverBot.Infrastructure.Tests/Telegram/Updates.cs" Link="Shared/Updates.cs" />
+    <Compile Include="../ChatArchiverBot.Infrastructure.Tests/Support/Sample.cs" Link="Shared/Sample.cs" />
+    <Compile Include="../ChatArchiverBot.Infrastructure.Tests/Support/FixedClock.cs" Link="Shared/FixedClock.cs" />
+    <Compile Include="../ChatArchiverBot.Infrastructure.Tests/Support/StoredChats.cs" Link="Shared/StoredChats.cs" />
+    <Compile Include="../ChatArchiverBot.Infrastructure.Tests/Support/StoredAdministrators.cs" Link="Shared/StoredAdministrators.cs" />
+  </ItemGroup>
+</Project>

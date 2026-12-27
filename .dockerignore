@@ -1,0 +1,17 @@
+# Only the sources and the build rules go into the build context.
+**/bin/
+**/obj/
+.git/
+.vs/
+.vscode/
+tests/
+plan/
+plans/
+todo/
+deploy/
+tmp-handover/
+CLAUDE.md
+**/*.user
+**/appsettings*.json
+**/.env
+**/.env.*

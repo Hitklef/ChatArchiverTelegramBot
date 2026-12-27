@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../ChatArchiverBot.Application/ChatArchiverBot.Application.csproj" />
+    <ProjectReference Include="../ChatArchiverBot.Domain/ChatArchiverBot.Domain.csproj" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <PackageReference Include="Npgsql" />
+    <PackageReference Include="SSH.NET" />
+    <PackageReference Include="Telegram.Bot" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Database/Migrations/*.sql" LogicalName="ChatArchiverBot.Infrastructure.Database.Migrations.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
